@@ -20,7 +20,27 @@ Notes:
  1. The temperature ranges are case/manufacturer dependent and might change.
  2. Additional standards might apply based on use-case.
 
-`Semi-ATE` is implemented as a **set of libraries**, a plug-in **to** the [Spyder](https://github.com/spyder-ide/spyder)-IDE and a plug-in system **for** the non-agnostic stuff (like: handlers, probers, testers, instrumnets, ...).
+`Semi-ATE` implements:
+
+1. A **set of libraries**
+2. A plug-in system **to** the [Spyder](https://github.com/spyder-ide/spyder)-IDE **AND** also a plug-in system **for** the non-agnostic stuff (like: equipment, actuators, testers, instrumnets, ...).
+3. The **T**est **E**xecution **S**oftware ([TES]())
+4. The **T**est **C**ell **C**ontroller ([TCC]()
+
+### Set of libraries
+
+The most notable libraries are:
+ - [STDF](https://github.com/ate-org/ATE.org/blob/master/src/ATE/data/STDF/README.md): **S**tandard **T**est **D**ata **F**ormat
+ - [SEDF](/src/ATE/data/SEDF/README.md): **S**tandard **E**prom **D**ata **F**ormat
+ - [RegMap](/src/ATE/data/RegMap/README.md): **Reg**ister **Map**
+ - [Measurements](/src/ATE/data/Measurements/README.md)
+ - [Metis](/src/ATE/data/Metis/README.md): 🧙
+
+### Plug-in system
+
+### Test Execution Software 
+
+### Test Cell Controller
 
 <p align="left">
   <img src="https://github.com/ate-org/Semi-ATE/blob/master/ATE/doc/plugin-system.png" width="500">
@@ -34,12 +54,6 @@ Notes:
 
 ## Set of libraries
 
-The most notable libraries are:
- - [STDF](https://github.com/ate-org/ATE.org/blob/master/src/ATE/data/STDF/README.md): **S**tandard **T**est **D**ata **F**ormat
- - [SEDF](/src/ATE/data/SEDF/README.md): **S**tandard **E**prom **D**ata **F**ormat
- - [RegMap](/src/ATE/data/RegMap/README.md): **Reg**ister **Map**
- - [Measurements](/src/ATE/data/Measurements/README.md)
- - [Metis](/src/ATE/data/Metis/README.md): 🧙
  
 
 
