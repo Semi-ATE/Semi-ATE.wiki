@@ -1,9 +1,5 @@
-# Semi-ATE
-
-`Semi-ATE` is a tester/instrument **agnostic** framework for **<ins>ATE ASIC testing</ins>** projects.
-
 # Description
-To recapitulate, `Semi-ATE` is a tester- and instrument **AGNOSTIC** framework for **ATE** (<ins>**A**</ins>utomatic <ins>**T**</ins>est <ins>**E**</ins>quipment) **ASIC** (<ins>**A**</ins>pplication <ins>**S**</ins>pecific <ins>**I**</ins>ntegrated <ins>**C**</ins>ircuit) testing** projects. This means that the system is **not** build around a specific instrument (let's consider an ATE tester for a moment as a super instrument😋), it rather focuses on 
+`Semi-ATE` is a tester-, instrument- and handler **AGNOSTIC** framework for **ATE** (<ins>**A**</ins>utomatic <ins>**T**</ins>est <ins>**E**</ins>quipment) **ASIC** (<ins>**A**</ins>pplication <ins>**S**</ins>pecific <ins>**I**</ins>ntegrated <ins>**C**</ins>ircuit) **testing** projects. This means that the system is **not** build around a specific instrument (let's consider an ATE tester for a moment as a super instrument😋), it rather focuses on 
 organizing semiconductor ATE testing (hence the project name: `Semi-ATE`) in such a way that **all** use- (and special) corner cases have their well known place. This enables the users (read: TE's & PE's) to focus on the **REAL** work (respectively: writing tests & organizing the tests into test programs).  
 
 The code for the individual tests is the **ONLY** code that needs writing, all the rest is `defining` and `configuring` by means of `wizards`! The moto behind this is "code is your enemy", meaning the less code you write, the fewer bugs you end up with. The added benefit is that everything has his 'well known place' which in turn enables us to have beautifull auditing tools running over the project that generate power point presentations, excel books and pdf's 😈 
