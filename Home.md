@@ -4,9 +4,9 @@ organizing semiconductor ATE testing (hence the project name: `Semi-ATE`) in suc
 
 The code for the individual tests is the **ONLY** code that needs writing, all the rest is `defining` and `configuring` by means of `wizards`! The moto behind this is "code is our enemy", meaning the less code you need to write, the faster you have results and the fewer bugs you end up with. The added benefit is that everything has his 'well known place' which in turn enables us to have beautifull auditing tools running over the project that generate power point presentations, excel books and pdf's 😈 
 
-The `automotive` semiconductor `sensor` industry has arguably the toughest demands when it comes to use- and corner-cases. That's why `ATE.org` is set up to fully support this industry from the beginning. The intend is that there will be only a few use- and corner-cases not covered initially, and of course we will also give those a place in `ATE.org`!
+The `automotive` semiconductor `sensor` industry has arguably the toughest demands when it comes to use- and corner-cases. That's why `Semi-ATE` is set up to fully support this industry from the beginning. The intend is that there will be only a few use- and corner-cases not covered initially, and of course we will also give those a place in `Semi-ATE`!
 
-`ATE.org` support the following 'electronic grades':
+`Semi-ATE` support the following 'electronic grades':
 
 | Grade        | Standards           | Temp range |
 | ------------- |:-------------:| -----:|
