@@ -27,7 +27,7 @@ Notes:
 3. The **T**est **E**xecution **S**oftware ([TES]())
 4. The **T**est **C**ell **C**ontroller ([TCC]()
 
-### Set of libraries
+## Set of libraries
 
 The most notable libraries are:
  - [STDF](https://github.com/ate-org/ATE.org/blob/master/src/ATE/data/STDF/README.md): **S**tandard **T**est **D**ata **F**ormat
