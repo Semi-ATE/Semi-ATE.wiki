@@ -27,7 +27,7 @@ Notes:
 3. The **T**est **E**xecution **S**oftware ([TES]())
 4. The **T**est **C**ell **C**ontroller ([TCC]()
 
-## Set of libraries
+# Set of libraries
 
 The most notable libraries are:
  - [STDF](https://github.com/ate-org/ATE.org/blob/master/src/ATE/data/STDF/README.md): **S**tandard **T**est **D**ata **F**ormat
@@ -36,11 +36,7 @@ The most notable libraries are:
  - [Measurements](/src/ATE/data/Measurements/README.md)
  - [Metis](/src/ATE/data/Metis/README.md): 🧙
 
-### Plug-in system
-
-### Test Execution Software 
-
-### Test Cell Controller
+# Plug-in system
 
 <p align="left">
   <img src="https://github.com/ate-org/Semi-ATE/blob/master/ATE/doc/plugin-system.png" width="500">
@@ -51,10 +47,16 @@ Notes:
 - `Semi-ATE` adds the **ATE-plugin project** type to Spyder, with which one can start a new plugin to `Semi-ATE`, making a series of equipment/instruments/actuators/testers available for `Semi-ATE`.
 - It is very well possible to make a `test program` without a physical instrument! (Think: Part Averaging Test - `PAT`)
 
+# Test Execution Software 
 
-## Set of libraries
+# Test Cell Controller
 
- 
+In `non-sensor ASIC testing`, the situation is simple, you have a handler/prober from one side and a tester (aka: ATE) from the other side. Both pretend (from software perspective) to be 'master' anyway, they 'fight' a bit and sooner or later they communicate with each other. 
+
+The ASIC in such case only need the `Temperature` actuator, and that one is usually build-in to the handler/prober.
+
+For `sensor ASIC testing`, we need an `actuator` to 'actuate' our sensor. (eg: magnetic-field, light, acceleration, position, pressure, ...) We thus no longer have 2 partners in our Test-Cell that need to work together, but at least 3! For sure, commercial handlers/probers don't have the above mentioned `actuators` as an 'option', so one ends up controlling the extra `actuator` from the ATE (tester) ... this is very tempting, as measuring something and reacting to measurements is the 'bread-and-butter' of any good ATE ... the problem is however that this way one creates a 'non-portable system' which in turn gives birth to a whole series of other problems. The `Test Cell Controller` (aka: **TCC**) solves these problems in an elegant way. (see [here]() for a more detailed description) 
+
 
 
 
