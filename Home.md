@@ -22,7 +22,7 @@ Notes:
 
 `Semi-ATE` is implemented as a **set of libraries**, a plug-in **to** the [Spyder](https://github.com/spyder-ide/spyder)-IDE and a plug-in system **for** the non-agnostic stuff (like: handlers, probers, testers, instrumnets, ...).
 
-![Plugin-System](docs/ATE.org/Plugin-System.png)
+![Plugin-System](ATE/doc/plugin-system.png)
 
 Note: It is very well possible to make a `test program` without a physical instrument! (Think: Part Averaging Test - `PAT`)
 
