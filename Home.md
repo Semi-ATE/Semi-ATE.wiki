@@ -26,7 +26,11 @@ Notes:
   <img src="https://github.com/ate-org/Semi-ATE/blob/master/ATE/doc/plugin-system.png" width="500">
 </p>
 
-Note: It is very well possible to make a `test program` without a physical instrument! (Think: Part Averaging Test - `PAT`)
+Notes: 
+- It adds the **ATE-test project** type to Spyder, with which one can organize ATE tests, test-programs, test-flows ... in a structured -and equipment agnostic- way.
+- It adds the **ATE-plugin project** type to Spyder, with which one can start a new plugin to `Semi-ATE`, making a series of equipment/instruments/actuators/testers available for `Semi-ATE`.
+- It is very well possible to make a `test program` without a physical instrument! (Think: Part Averaging Test - `PAT`)
+
 
 ## Set of libraries
 
@@ -37,17 +41,10 @@ The most notable libraries are:
  - [Measurements](/src/ATE/data/Measurements/README.md)
  - [Metis](/src/ATE/data/Metis/README.md): 🧙
  
-## Plug-in system to Spyder
-
-It adds the **ATE project type** to Spyder, with which one can organize ATE tests, test-programs, test-flows ... in a structured -and equipment agnostic- way.
-
-## Plug-in system for the non-agnostic stuff
-
-The `equipment` is brought in by means of plug-ins to ATE.org itself.
 
 
 
-... give me more ...
+
 
 
 
