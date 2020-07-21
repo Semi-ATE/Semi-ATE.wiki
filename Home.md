@@ -20,7 +20,7 @@ Notes:
  1. The temperature ranges are case/manufacturer dependent and might change.
  2. Additional standards might apply based on use-case.
 
-`ATE.org` is implemented as a **set of libraries**, a **plug-in system to** the [Spyder](https://github.com/spyder-ide/spyder)-IDE and a **plug-in system** for the non-agnostic stuff (like: handlers, probers, testers, instrumnets, ...).
+`Semi-ATE` is implemented as a **set of libraries**, a plug-in **to** the [Spyder](https://github.com/spyder-ide/spyder)-IDE and a plug-in system **for** the non-agnostic stuff (like: handlers, probers, testers, instrumnets, ...).
 
 ![Plugin-System](docs/ATE.org/Plugin-System.png)
 
