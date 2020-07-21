@@ -22,7 +22,7 @@ Notes:
 
 `Semi-ATE` is implemented as a **set of libraries**, a plug-in **to** the [Spyder](https://github.com/spyder-ide/spyder)-IDE and a plug-in system **for** the non-agnostic stuff (like: handlers, probers, testers, instrumnets, ...).
 
-<p align="center">
+<p align="left">
   <img src="https://github.com/ate-org/Semi-ATE/blob/master/ATE/doc/plugin-system.png" width="500">
 </p>
 
