@@ -27,8 +27,8 @@ Notes:
 </p>
 
 Notes: 
-- It adds the **ATE-test project** type to Spyder, with which one can organize ATE tests, test-programs, test-flows ... in a structured -and equipment agnostic- way.
-- It adds the **ATE-plugin project** type to Spyder, with which one can start a new plugin to `Semi-ATE`, making a series of equipment/instruments/actuators/testers available for `Semi-ATE`.
+- `Semi-ATE` adds the **ATE-test project** type to Spyder, with which one can organize ATE tests, test-programs, test-flows ... in a structured -and equipment agnostic- way.
+- `Semi-ATE` adds the **ATE-plugin project** type to Spyder, with which one can start a new plugin to `Semi-ATE`, making a series of equipment/instruments/actuators/testers available for `Semi-ATE`.
 - It is very well possible to make a `test program` without a physical instrument! (Think: Part Averaging Test - `PAT`)
 
 
