@@ -25,7 +25,7 @@ Notes:
 1. A **set of libraries**
 2. A plug-in system **to** the [Spyder](https://github.com/spyder-ide/spyder)-IDE **AND** also a plug-in system **for** the non-agnostic stuff (like: equipment, actuators, testers, instrumnets, ...).
 3. The **T**est **E**xecution **S**oftware ([TES]())
-4. The **T**est **C**ell **C**ontroller ([TCC]()
+4. The **T**est **C**ell **C**ontroller ([TCC]())
 
 # Set of libraries
 
